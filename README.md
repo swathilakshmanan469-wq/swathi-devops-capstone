@@ -115,3 +115,5 @@ A cron job runs daily at 01:00 server time. Backup archives older than 7 days ar
 - Private keys, passwords, and access tokens must never be committed to this repository.
 - Jenkins and monitoring interfaces should remain restricted to trusted IP addresses.
 - Review AWS resource usage and charges regularly.
+
+SCM polling trigger verification completed.
