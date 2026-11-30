@@ -118,3 +118,5 @@ A cron job runs daily at 01:00 server time. Backup archives older than 7 days ar
 
 SCM polling trigger verification completed.
 SCM polling trigger second verification.
+
+Jenkins SCM polling verification after job configuration save.
