@@ -117,6 +117,6 @@ A cron job runs daily at 01:00 server time. Backup archives older than 7 days ar
 - Review AWS resource usage and charges regularly.
 
 SCM polling trigger verification completed.
-SCM polling trigger second verification.
+Jenkins Poll SCM schedule is saved at H/5 * * * *; the next GitHub commit is used to verify automatic build triggering.
 
 Jenkins SCM polling verification after job configuration save.
