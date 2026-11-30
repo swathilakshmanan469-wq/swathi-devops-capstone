@@ -1,8 +1,8 @@
-# SkillVerse AI - DevOps Capstone Project
+# DevOps Capstone Dashboard
 
 ## Project Description
 
-SkillVerse AI is a simple Node.js and Express web application used to demonstrate an end-to-end DevOps delivery workflow. Application source code is stored in GitHub. Jenkins runs on a dedicated AWS EC2 instance and automates testing, Docker image build, Docker Hub publishing, deployment to a separate application EC2 instance, and backup/cron setup. Prometheus, Node Exporter, and Grafana provide infrastructure monitoring.
+DevOps Capstone Dashboard is a simple Node.js and Express web application used to demonstrate an end-to-end DevOps delivery workflow. Application source code is stored in GitHub. Jenkins runs on a dedicated AWS EC2 instance and automates testing, Docker image build, Docker Hub publishing, deployment to a separate application EC2 instance, and backup/cron setup. Prometheus, Node Exporter, and Grafana provide infrastructure monitoring.
 
 ## Technology Stack
 
